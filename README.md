@@ -15,7 +15,7 @@ Here are some ideas to get you started:
 - ⚡ Fun fact: ...
 -->
 
-🌱 I’m currently a senior student pursuing an undergraduate degree in Computer Science in Wenzhou Kean University!
+🌱 I’m a senior student pursuing an undergraduate degree in Computer Science in Wenzhou Kean University! Currently learning and working on edge device detection ;)
 
 
 ### Interests
