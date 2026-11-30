@@ -32,6 +32,7 @@ Here are some ideas to get you started:
 -![Bash](https://img.shields.io/badge/Bash-4EAA25?style=for-the-badge&logo=gnubash&logoColor=white)
 --![Overleaf]()-->
 
+<!--
 --### 📫 How to reach me
 --[![Email](https://img.shields.io/badge/Email-0078D4?style=for-the-badge&logo=microsoftoutlook&logoColor=white)](mailto:hadassahwong19@outlook.sg)
 --[![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/h-19w)
