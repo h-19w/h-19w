@@ -32,24 +32,21 @@ Here are some ideas to get you started:
 
 
 ------
-
-
-
 <p align="center">
   <a href="https://github.com/h-19w"><img src="https://capsule-render.vercel.app/api?type=rounded&color=0:D8F3DC,100:B7E4C7&height=220&section=header&text=Hadassah%20Wong&fontSize=70&fontColor=1F3D2B&fontFamily=Roboto&animation=fadeIn&fontAlignY=42&desc=CS%20Student%20%C2%B7%20Networking%20and%20Security&descSize=24&descAlignY=64" width="100%" alt="Hadassah Wong, CS student, networking and security" /></a>
-  <img src="https://readme-typing-svg.demolab.com?font=Roboto&size=30&duration=2000&pause=1600&color=1F3D2B&background=B7E4C7&center=true&vCenter=true&width=854&height=64&lines=%3E+hello+%3A%29%29;%3E+i+take+stuff+apart.;%3E+then+i+put+it+back+together." width="100%" alt="hello, i take stuff apart, then i put it back together" />
+  <img src="https://readme-typing-svg.demolab.com?font=Roboto&size=30&duration=2000&pause=1600&color=FFFFFF&background=000000&center=true&vCenter=true&width=854&height=64&lines=%3E+hello+%3A%29%29;%3E+i+take+stuff+apart.;%3E+then+i+put+it+back+together." width="100%" alt="hello, i take stuff apart, then i put it back together" />
 </p>
 
 <p align="center">
-  <a href="https://www.linkedin.com/in/kei-wai-hadassah-wong-39a377303/"><img src="https://img.shields.io/badge/LinkedIn-CDEFE3?style=for-the-badge" alt="LinkedIn" /></a>
+  <a href="https://www.linkedin.com/in/kei-wai-hadassah-wong-39a377303/"><img src="https://img.shields.io/badge/LinkedIn-D3E4F8?style=for-the-badge" alt="LinkedIn" /></a>
   <a href="https://github.com/h-19w"><img src="https://img.shields.io/badge/GitHub-E0D7F7?style=for-the-badge" alt="GitHub" /></a>
   <a href="mailto:hadassahwong19@outlook.sg"><img src="https://img.shields.io/badge/Email-FAD5E1?style=for-the-badge" alt="Email" /></a>
 </p>
 
 <p align="center">
-  <img src="https://img.shields.io/badge/2027-expected_graduation-D8F3DC?style=for-the-badge&labelColor=2D6A4F" alt="2027: expected graduation" />
-  <img src="https://img.shields.io/badge/4-certificates_and_trainings-D8F3DC?style=for-the-badge&labelColor=2D6A4F" alt="4: certificates and trainings" />
-  <img src="https://img.shields.io/badge/TryHackMe-for_fun-D8F3DC?style=for-the-badge&labelColor=2D6A4F" alt="TryHackMe: for fun" />
+  <img src="https://img.shields.io/badge/2027-expected_graduation-FAF0A8?style=for-the-badge&labelColor=FDF8D6" alt="2027: expected graduation" />
+  <img src="https://img.shields.io/badge/4-certificates_and_trainings-FAF0A8?style=for-the-badge&labelColor=FDF8D6" alt="4: certificates and trainings" />
+  <img src="https://img.shields.io/badge/TryHackMe-for_fun-FAF0A8?style=for-the-badge&labelColor=FDF8D6" alt="TryHackMe: for fun" />
 </p>
 
 ## 🧬 about
