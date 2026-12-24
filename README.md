@@ -45,8 +45,8 @@ Here are some ideas to get you started:
 
 <p align="center">
   <img src="https://img.shields.io/badge/2027-expected_graduation-FAF0A8?style=for-the-badge&labelColor=EBD567" alt="2027: expected graduation" />
-  <img src="https://img.shields.io/badge/4-certificates_and_trainings-FAF0A8?style=for-the-badge&labelColor=EBD567" alt="4: certificates and trainings" />
-  <img src="https://img.shields.io/badge/TryHackMe-for_fun-FAF0A8?style=for-the-badge&labelColor=EBD567" alt="TryHackMe: for fun" />
+  <!--<img src="https://img.shields.io/badge/4-certificates_and_trainings-FAF0A8?style=for-the-badge&labelColor=EBD567" alt="4: certificates and trainings" />
+  <img src="https://img.shields.io/badge/TryHackMe-for_fun-FAF0A8?style=for-the-badge&labelColor=EBD567" alt="TryHackMe: for fun" /> -->
 </p>
 
 ## 🧬 about
