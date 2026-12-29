@@ -94,7 +94,7 @@ me = {
   </tr>
 </table>
 
-## 📜 training
+## 📜 certs
 
 - Cybersecurity Foundations: Security Architecture
 - Introduction to Identity and Access Management
@@ -105,7 +105,7 @@ me = {
 <summary><b>📚 relevant coursework</b></summary>
 <br />
 
-Database Systems · Data Structures and Algorithms · Computer Organization and Architecture · Big Data Analytics · Networking Foundations · Cybersecurity 
+Database Systems · Data Structures and Algorithms · Computer Organization and Architecture · Big Data Analytics · Principles of Networking · Cybersecurity · 
 
 </details>
 
