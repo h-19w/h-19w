@@ -100,6 +100,7 @@ me = {
 - Introduction to Identity and Access Management
 - Networking Foundations: Protocols and CLI Tools
 - Introduction to Cybersecurity
+- more coming soon~
 
 <details>
 <summary><b>📚 relevant coursework</b></summary>
